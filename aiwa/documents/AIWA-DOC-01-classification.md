@@ -49,7 +49,7 @@ Proprietary and confidential. All rights reserved.
 | CONFIDENTIAL | Documents for AIWA and Starisian leadership and designated personnel |
 | CONFIDENTIAL · PATENT PENDING | Confidential documents that contain or reference patent-sensitive material |
 
-2.1.2 All documents in this repository carry a minimum classification of CONFIDENTIAL unless AIWA has expressly designated a document as PUBLIC.
+2.1.2 All documents in this repository carry a minimum classification of CONFIDENTIAL unless the classification authority for the relevant document series, as defined in §2.2.1, has expressly designated the document as PUBLIC.
 
 ### 2.2 Classification Authority
 
