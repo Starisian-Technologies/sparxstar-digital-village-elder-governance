@@ -370,7 +370,7 @@ This statement governs the interpretation of all DVE documentation. Any provisio
 
 7.2.1 Governed artifacts are classified into the following dataset governance tiers:
 
-(a) **Tier 1 — Unrestricted**: Artifacts authorised for AI training, evaluation, and inference without additional per-use governance checks.
+(a) **Tier 1 — Unrestricted**: Artifacts authorised for AI training, evaluation, and inference without additional per-use AIWA approval. Every processing operation remains subject to Sieve evaluation and requires a valid operation-specific Release Receipt.
 
 (b) **Tier 2 — Restricted Use**: Artifacts authorised for specific AI uses, subject to per-use governance check through the Sieve.
 
@@ -387,7 +387,7 @@ This statement governs the interpretation of all DVE documentation. Any provisio
 7.3.1 Every dataset assembly operation within DVE must:
 
 (a) Verify the dataset classification tier of each artifact proposed for inclusion;
-(b) Obtain Release Receipts from the Sieve for all Tier 2 artifacts proposed for inclusion;
+(b) Obtain valid Release Receipts from the Sieve for every artifact proposed for inclusion (Tier 1, Tier 2, or Tier 3);
 (c) Obtain explicit AIWA authorisation for all Tier 3 artifacts proposed for inclusion;
 (d) Reject inclusion of Tier 4 and Tier 5 artifacts;
 (e) Record the dataset composition and governance basis in the audit log.
