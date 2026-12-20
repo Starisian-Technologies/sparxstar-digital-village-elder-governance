@@ -69,7 +69,7 @@ Proprietary and confidential. All rights reserved.
 
 2.4.1 At intake, every work must be assigned an initial artifact category in accordance with AIWA-DOC-01 (Governance Artifact Taxonomy). The initial category determines the default dataset classification tier and cultural restriction status applicable to the artifact.
 
-2.4.2 Community representatives submitting folklore or TCEs must provide the applicable Group Policy declaration at intake. Absent a Group Policy declaration, the work is assigned individual contributor defaults, which may not adequately protect community rights.
+2.4.2 Community representatives submitting folklore or TCEs must provide the applicable Group Policy declaration at intake. Absent a Group Policy declaration, the material is not admitted to intake and is held for AIWA review, retaining its Tier 3 default and cultural restrictions under AIWA-DOC-01, Section 3.4.
 
 ### 2.5 Provenance Documentation
 
