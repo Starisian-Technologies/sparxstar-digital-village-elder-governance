@@ -13,7 +13,7 @@ Proprietary and confidential. All rights reserved.
 | Classification | CONFIDENTIAL · PATENT PENDING |
 | Date | May 2026 |
 | Issuing Authority | Joint — AI West Africa and Starisian Technologies |
-| Cross-Reference | AIWA-DOC-01, AIWA-DOC-02, AIWA-DOC-03, STAR-POL-01, STAR-POL-02, STAR-POL-03, STAR-POL-04, STAR-POL-05 (pending), DVE-STD-01 |
+| Cross-Reference | AIWA-DOC-01, AIWA-DOC-02, AIWA-DOC-03, STAR-POL-01, STAR-POL-02, STAR-POL-03, STAR-POL-04, STAR-POL-05 (pending), DVE-STD-01, DVE-PROC-01 (pending), DVE-PROC-02 (pending), DVE-PROC-03 (pending) |
 
 ---
 
@@ -565,7 +565,7 @@ This statement governs the interpretation of all DVE documentation. Any provisio
 (b) The Release Receipt chain for each processing operation in the provenance chain;
 (c) The audit log entries for each governance-relevant event in the artifact's lifecycle.
 
-11.3.2 AIWA has the right to request a complete traceability report for any governed artifact at any time. DVE must produce traceability reports within the timeframe defined in DVE-PROC (Traceability Report Procedures).
+11.3.2 AIWA has the right to request a complete traceability report for any governed artifact at any time. DVE must produce traceability reports within the timeframe defined in DVE-PROC-03 (Traceability Report Procedures, pending).
 
 ---
 

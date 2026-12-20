@@ -51,7 +51,7 @@ Proprietary and confidential. All rights reserved.
 
 2.2.1 Retention periods for governed artifacts are determined by AIWA's governance policies. Starisian implements retention periods as required by AIWA policy and applicable law.
 
-2.2.2 ArtifactGovernanceDeclaration records are retained permanently as governance records. Retention of ArtifactGovernanceDeclaration records is required to preserve provenance chain integrity and is not subject to contributor revocation or AIWA deletion instructions directed at the artifact itself. Where an ArtifactGovernanceDeclaration contains identity references that constitute personal data under applicable law, those identity references are subject to applicable data protection obligations, which are addressed in accordance with DVE-FRM-01, Section 10.4.
+2.2.2 ArtifactGovernanceDeclaration records are retained as governance records and are not deleted solely because the associated governed artifact is deleted, consistent with DVE-FRM-01, Section 10.4. Retention and disposition of these records remain subject to applicable AIWA governance policies, applicable law, and data protection obligations. Identity references within a record are subject to those obligations and are not exempt from applicable data protection requirements.
 
 ### 2.3 Deletion Capability
 
