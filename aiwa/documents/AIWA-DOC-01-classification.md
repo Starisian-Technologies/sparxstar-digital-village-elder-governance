@@ -110,7 +110,7 @@ Proprietary and confidential. All rights reserved.
 | Folklore | Tier 3 | Yes — community authority | Yes |
 | TCE | Tier 3 | Yes — AIWA and community authority | Yes |
 | Derived Work | Inherited from source | Inherited from source | Inherited from source |
-| AI Model | Tier 2 | Inherited from training dataset | Inherited from training dataset |
+| AI Model | Inherited from training dataset | Inherited from training dataset | Inherited from training dataset |
 | Dataset | Derived from composition | Derived from composition | Derived from composition |
 
 ### 3.5 Derivative Governance
