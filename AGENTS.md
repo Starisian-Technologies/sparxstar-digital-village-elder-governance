@@ -178,7 +178,7 @@ Every new document must include:
 ```markdown
 | Field | Value |
 |---|---|
-| Document ID | [e.g., DVE-FRM-01, AIWA-DOC-01, STAR-POL-01] |
+| Document ID | [SERIES]-[TYPE]-[NUMBER] |
 | Version | 1.0 |
 | Status | Draft / Active / Normative / Superseded |
 | Classification | CONFIDENTIAL or CONFIDENTIAL · PATENT PENDING |
