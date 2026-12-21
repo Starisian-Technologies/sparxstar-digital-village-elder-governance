@@ -4,6 +4,10 @@
 
 name: Generate Governance Document Outputs
 
+concurrency:
+  group: generate-outputs-${{ github.ref }}
+  cancel-in-progress: true
+
 on:
   push:
     branches:
@@ -110,6 +114,11 @@ jobs:
           if git diff --staged --quiet; then
             echo "No output changes to commit."
           else
+            git fetch origin "${GITHUB_REF_NAME}"
+            if [ "$(git rev-parse HEAD)" != "$(git rev-parse FETCH_HEAD)" ]; then
+              echo "Branch advanced during generation; the latest workflow run must regenerate outputs."
+              exit 1
+            fi
             git commit -m "[ci] regenerate governance document outputs"
             git push
           fi
