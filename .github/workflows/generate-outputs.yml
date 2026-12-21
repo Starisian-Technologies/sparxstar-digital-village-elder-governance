@@ -14,7 +14,6 @@ on:
       - "archive/**"
       - "README.md"
       - "AGENTS.md"
-      - ".github/workflows/**"
 
 jobs:
   generate-outputs:
