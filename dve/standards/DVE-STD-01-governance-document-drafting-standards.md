@@ -305,7 +305,7 @@ Proprietary and confidential. All rights reserved.
 6.2.1 When writing about AI systems or AI processing within this governance context:
 
 (a) Do not anthropomorphise AI systems ("the AI decides");
-(b) Assign governance authority to institutions (AIWA, Starisian, DVE) not to systems;
+(b) Assign governance authority to AIWA, infrastructure authority to Starisian, and enforcement responsibility to DVE; do not assign independent authority to AI systems;
 (c) Describe AI systems by their function: "model", "processing operation", "inference system";
 (d) Do not use "AI" as a vague concept. Specify: "AI training operation", "AI inference", "AI model".
 
