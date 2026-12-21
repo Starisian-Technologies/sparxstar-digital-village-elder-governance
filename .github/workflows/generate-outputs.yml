@@ -39,6 +39,7 @@ jobs:
       - name: Create output directories
         run: |
           mkdir -p outputs/docx outputs/pdf
+          rm -f outputs/docx/*.docx outputs/pdf/*.pdf
 
       # ── Convert MD → DOCX ───────────────────────────────────────────────
       - name: Convert Markdown to DOCX
