@@ -42,7 +42,7 @@ Proprietary and confidential. All rights reserved.
 | Tier 1 — Unrestricted | Standard | Standard access controls |
 | Tier 2 — Restricted Use | Restricted | Sieve-gated access |
 | Tier 3 — Culturally Restricted | Highly Restricted | AIWA-authorisation-gated access |
-| Tier 4 — Prohibited | Locked | No processing access |
+| Tier 4 — Prohibited | Locked | No AI dataset processing access; non-AI uses remain subject to applicable permissions and Sieve evaluation |
 | Tier 5 — QUARANTINE | Quarantine | Isolated, pending governance resolution |
 
 2.1.2 The technical classification tier determines the storage controls and access restrictions applied at the infrastructure layer. The governance classification tier (AIWA's determination) determines which technical tier applies.
